@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Favorite Vocaloid Songs</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: linear-gradient(to right, #40e0d0, #a0f0f0);
+    color: #333;
+}
+
+header {
+    text-align: center;
+    padding: 30px;
+    color: white;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    border-radius: 15px;
+    width: 250px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+button {
+    margin-top: 10px;
+    padding: 10px;
+    border: none;
+    background: #40e0d0;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #2bc7b5;
+}
+
+/* Login */
+.login-box {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+}
+
+.login-box input {
+    width: 100%;
+    padding: 8px;
+    margin: 5px 0;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>My Favorite Vocaloid Songs</h1>
+    <p>A curated list of my favorite Vocaloid tracks</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#" onclick="openLogin()">Login</a>
+</nav>
+
+<div class="container">
+
+    <div class="card">
+        <img src="https://share.google/tKRvfYyYKqnLSjumQ">
+        <h3>Inochi Bakkari</h3>
+        <button onclick="visit('https://youtu.be/YDnZFwlZa1g')">Visit</button>
+    </div>
+
+    <div class="card">
+        <img src="https://share.google/6Exrt5n5Gsc1kuXSZ">
+        <h3>Rakuraku anrakushi</h3>
+        <button onclick="visit('https://youtu.be/1gnISlt_mhU')">Visit</button>
+    </div>
+
+    <div class="card">
+        <img src="https://share.google/u3dW4cydH4q37JfTQ">
+        <h3>Netsu ijou</h3>
+        <button onclick="visit('https://youtu.be/b2NTglk9tvI')">Visit</button>
+    </div>
+
+</div>
+
+<!-- LOGIN -->
+<div class="login-box" id="loginBox">
+    <h3>Login / Sign Up</h3>
+    <input type="email" placeholder="Email">
+    <input type="password" placeholder="Password">
+    <button onclick="alert('Login berhasil (simulasi)')">Login</button>
+    <button onclick="closeLogin()">Close</button>
+</div>
+
+<script>
+function visit(link) {
+    window.open(link, "_blank");
+}
+
+function openLogin() {
+    document.getElementById("loginBox").style.display = "block";
+}
+
+function closeLogin() {
+    document.getElementById("loginBox").style.display = "none";
+}
+</script>
+
+</body>
+</html>
